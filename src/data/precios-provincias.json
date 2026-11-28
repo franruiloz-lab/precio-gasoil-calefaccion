@@ -3,7 +3,7 @@
   "provincias": {
     "caceres": {
       "precioMedio": 1.712,
-      "precioMin": 1.569,
+      "precioMin": 1.57,
       "precioMax": 1.79,
       "variacionSemanal": 0
     },
@@ -45,7 +45,7 @@
     },
     "girona": {
       "precioMedio": 1.654,
-      "precioMin": 1.491,
+      "precioMin": 1.492,
       "precioMax": 1.761,
       "variacionSemanal": 0
     },
@@ -68,10 +68,10 @@
       "variacionSemanal": 0
     },
     "huelva": {
-      "precioMedio": 1.713,
+      "precioMedio": 1.714,
       "precioMin": 1.597,
       "precioMax": 1.795,
-      "variacionSemanal": 0
+      "variacionSemanal": 0.001
     },
     "huesca": {
       "precioMedio": 1.659,
@@ -80,10 +80,10 @@
       "variacionSemanal": 0
     },
     "jaen": {
-      "precioMedio": 1.708,
+      "precioMedio": 1.707,
       "precioMin": 1.578,
       "precioMax": 1.796,
-      "variacionSemanal": 0
+      "variacionSemanal": -0.001
     },
     "leon": {
       "precioMedio": 1.673,
@@ -152,16 +152,16 @@
       "variacionSemanal": 0
     },
     "las-palmas": {
-      "precioMedio": 1.55,
-      "precioMin": 1.439,
+      "precioMedio": 1.551,
+      "precioMin": 1.44,
       "precioMax": 1.617,
-      "variacionSemanal": 0
+      "variacionSemanal": 0.001
     },
     "pontevedra": {
       "precioMedio": 1.677,
       "precioMin": 1.52,
       "precioMax": 1.771,
-      "variacionSemanal": -0.001
+      "variacionSemanal": 0
     },
     "salamanca": {
       "precioMedio": 1.699,
@@ -179,19 +179,19 @@
       "precioMedio": 1.678,
       "precioMin": 1.443,
       "precioMax": 1.786,
-      "variacionSemanal": -0.001
+      "variacionSemanal": 0
     },
     "segovia": {
-      "precioMedio": 1.668,
+      "precioMedio": 1.669,
       "precioMin": 1.54,
       "precioMax": 1.752,
-      "variacionSemanal": 0
+      "variacionSemanal": 0.001
     },
     "sevilla": {
       "precioMedio": 1.68,
       "precioMin": 1.54,
       "precioMax": 1.795,
-      "variacionSemanal": 0.001
+      "variacionSemanal": 0
     },
     "soria": {
       "precioMedio": 1.651,
@@ -208,14 +208,14 @@
     "teruel": {
       "precioMedio": 1.674,
       "precioMin": 1.501,
-      "precioMax": 1.776,
+      "precioMax": 1.777,
       "variacionSemanal": 0
     },
     "toledo": {
-      "precioMedio": 1.686,
+      "precioMedio": 1.685,
       "precioMin": 1.529,
       "precioMax": 1.79,
-      "variacionSemanal": 0.001
+      "variacionSemanal": -0.001
     },
     "valencia": {
       "precioMedio": 1.627,
@@ -225,9 +225,9 @@
     },
     "valladolid": {
       "precioMedio": 1.658,
-      "precioMin": 1.491,
+      "precioMin": 1.492,
       "precioMax": 1.771,
-      "variacionSemanal": -0.002
+      "variacionSemanal": 0
     },
     "bizkaia": {
       "precioMedio": 1.67,
@@ -275,19 +275,19 @@
       "precioMedio": 1.705,
       "precioMin": 1.597,
       "precioMax": 1.78,
-      "variacionSemanal": 0.001
+      "variacionSemanal": 0
     },
     "badajoz": {
-      "precioMedio": 1.686,
+      "precioMedio": 1.687,
       "precioMin": 1.54,
       "precioMax": 1.8,
-      "variacionSemanal": 0
+      "variacionSemanal": 0.001
     },
     "islas-baleares": {
-      "precioMedio": 1.747,
+      "precioMedio": 1.746,
       "precioMin": 1.617,
       "precioMax": 1.809,
-      "variacionSemanal": 0
+      "variacionSemanal": -0.001
     },
     "barcelona": {
       "precioMedio": 1.615,

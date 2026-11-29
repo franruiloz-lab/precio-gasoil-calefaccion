@@ -5,128 +5,128 @@
   "nacional": {
     "precioMedio": 1.659,
     "precioMin": 1.51,
-    "precioMax": 1.771,
-    "variacionSemanal": -0.004,
+    "precioMax": 1.77,
+    "variacionSemanal": 0,
     "variacionMensual": -0.102
   },
   "regiones": {
     "comunidad-valenciana": {
       "precioMedio": 1.637,
-      "precioMin": 1.5,
-      "precioMax": 1.736,
-      "variacionSemanal": -0.004,
+      "precioMin": 1.501,
+      "precioMax": 1.732,
+      "variacionSemanal": 0,
       "variacionMensual": -0.105
     },
     "extremadura": {
       "precioMedio": 1.692,
       "precioMin": 1.539,
       "precioMax": 1.799,
-      "variacionSemanal": -0.004,
+      "variacionSemanal": 0,
       "variacionMensual": -0.097
     },
     "galicia": {
       "precioMedio": 1.682,
       "precioMin": 1.52,
-      "precioMax": 1.77,
-      "variacionSemanal": -0.004,
+      "precioMax": 1.766,
+      "variacionSemanal": 0,
       "variacionMensual": -0.106
     },
     "madrid": {
       "precioMedio": 1.667,
-      "precioMin": 1.529,
-      "precioMax": 1.775,
-      "variacionSemanal": -0.004,
+      "precioMin": 1.53,
+      "precioMax": 1.776,
+      "variacionSemanal": 0,
       "variacionMensual": -0.109
     },
     "murcia": {
-      "precioMedio": 1.637,
+      "precioMedio": 1.638,
       "precioMin": 1.51,
-      "precioMax": 1.731,
-      "variacionSemanal": -0.005,
-      "variacionMensual": -0.101
+      "precioMax": 1.732,
+      "variacionSemanal": 0.001,
+      "variacionMensual": -0.1
     },
     "navarra": {
-      "precioMedio": 1.62,
-      "precioMin": 1.5,
-      "precioMax": 1.731,
+      "precioMedio": 1.619,
+      "precioMin": 1.501,
+      "precioMax": 1.732,
       "variacionSemanal": -0.001,
-      "variacionMensual": -0.126
+      "variacionMensual": -0.127
     },
     "pais-vasco": {
       "precioMedio": 1.678,
       "precioMin": 1.51,
-      "precioMax": 1.785,
-      "variacionSemanal": -0.003,
+      "precioMax": 1.78,
+      "variacionSemanal": 0,
       "variacionMensual": -0.119
     },
     "la-rioja": {
       "precioMedio": 1.653,
       "precioMin": 1.516,
       "precioMax": 1.77,
-      "variacionSemanal": -0.004,
+      "variacionSemanal": 0,
       "variacionMensual": -0.111
     },
     "andalucia": {
       "precioMedio": 1.679,
       "precioMin": 1.539,
-      "precioMax": 1.784,
-      "variacionSemanal": -0.003,
+      "precioMax": 1.78,
+      "variacionSemanal": 0,
       "variacionMensual": -0.094
     },
     "aragon": {
       "precioMedio": 1.65,
-      "precioMin": 1.5,
+      "precioMin": 1.501,
       "precioMax": 1.741,
-      "variacionSemanal": -0.004,
+      "variacionSemanal": 0,
       "variacionMensual": -0.109
     },
     "asturias": {
       "precioMedio": 1.714,
-      "precioMin": 1.596,
+      "precioMin": 1.597,
       "precioMax": 1.789,
-      "variacionSemanal": -0.005,
+      "variacionSemanal": 0,
       "variacionMensual": -0.108
     },
     "islas-baleares": {
       "precioMedio": 1.735,
-      "precioMin": 1.606,
-      "precioMax": 1.808,
-      "variacionSemanal": -0.011,
+      "precioMin": 1.607,
+      "precioMax": 1.809,
+      "variacionSemanal": 0,
       "variacionMensual": -0.126
     },
     "islas-canarias": {
-      "precioMedio": 1.581,
+      "precioMedio": 1.582,
       "precioMin": 1.487,
       "precioMax": 1.644,
-      "variacionSemanal": -0.001,
-      "variacionMensual": -0.005
+      "variacionSemanal": 0.001,
+      "variacionMensual": -0.004
     },
     "cantabria": {
       "precioMedio": 1.675,
       "precioMin": 1.443,
-      "precioMax": 1.779,
-      "variacionSemanal": -0.003,
+      "precioMax": 1.78,
+      "variacionSemanal": 0,
       "variacionMensual": -0.117
     },
     "castilla-la-mancha": {
       "precioMedio": 1.678,
-      "precioMin": 1.529,
-      "precioMax": 1.789,
-      "variacionSemanal": -0.003,
+      "precioMin": 1.53,
+      "precioMax": 1.79,
+      "variacionSemanal": 0,
       "variacionMensual": -0.096
     },
     "castilla-y-leon": {
       "precioMedio": 1.672,
       "precioMin": 1.539,
       "precioMax": 1.77,
-      "variacionSemanal": -0.004,
+      "variacionSemanal": 0,
       "variacionMensual": -0.113
     },
     "cataluna": {
       "precioMedio": 1.619,
       "precioMin": 1.433,
-      "precioMax": 1.741,
-      "variacionSemanal": -0.004,
+      "precioMax": 1.738,
+      "variacionSemanal": 0,
       "variacionMensual": -0.119
     }
   }

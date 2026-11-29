@@ -2,10 +2,10 @@
   "lastUpdated": "2026-11-29",
   "provincias": {
     "caceres": {
-      "precioMedio": 1.708,
+      "precioMedio": 1.707,
       "precioMin": 1.569,
       "precioMax": 1.79,
-      "variacionSemanal": 0.001
+      "variacionSemanal": -0.001
     },
     "cadiz": {
       "precioMedio": 1.657,
@@ -20,10 +20,10 @@
       "variacionSemanal": 0
     },
     "ciudad-real": {
-      "precioMedio": 1.681,
+      "precioMedio": 1.68,
       "precioMin": 1.53,
       "precioMax": 1.799,
-      "variacionSemanal": 0.001
+      "variacionSemanal": -0.001
     },
     "cordoba": {
       "precioMedio": 1.702,
@@ -32,10 +32,10 @@
       "variacionSemanal": 0
     },
     "a-coruna": {
-      "precioMedio": 1.672,
+      "precioMedio": 1.671,
       "precioMin": 1.482,
       "precioMax": 1.761,
-      "variacionSemanal": 0
+      "variacionSemanal": -0.001
     },
     "cuenca": {
       "precioMedio": 1.663,
@@ -50,10 +50,10 @@
       "variacionSemanal": 0
     },
     "granada": {
-      "precioMedio": 1.651,
+      "precioMedio": 1.65,
       "precioMin": 1.51,
-      "precioMax": 1.738,
-      "variacionSemanal": 0
+      "precioMax": 1.732,
+      "variacionSemanal": -0.001
     },
     "guadalajara": {
       "precioMedio": 1.691,
@@ -95,7 +95,7 @@
       "precioMedio": 1.609,
       "precioMin": 1.363,
       "precioMax": 1.755,
-      "variacionSemanal": -0.002
+      "variacionSemanal": 0
     },
     "la-rioja": {
       "precioMedio": 1.653,
@@ -104,10 +104,10 @@
       "variacionSemanal": 0
     },
     "lugo": {
-      "precioMedio": 1.718,
+      "precioMedio": 1.717,
       "precioMin": 1.643,
       "precioMax": 1.78,
-      "variacionSemanal": 0.001
+      "variacionSemanal": -0.001
     },
     "madrid": {
       "precioMedio": 1.667,
@@ -116,28 +116,28 @@
       "variacionSemanal": 0
     },
     "malaga": {
-      "precioMedio": 1.702,
+      "precioMedio": 1.701,
       "precioMin": 1.596,
       "precioMax": 1.78,
-      "variacionSemanal": 0.001
+      "variacionSemanal": -0.001
     },
     "murcia": {
       "precioMedio": 1.638,
       "precioMin": 1.51,
       "precioMax": 1.732,
-      "variacionSemanal": 0.001
+      "variacionSemanal": 0
     },
     "navarra": {
       "precioMedio": 1.619,
       "precioMin": 1.501,
       "precioMax": 1.732,
-      "variacionSemanal": -0.001
+      "variacionSemanal": 0
     },
     "ourense": {
-      "precioMedio": 1.687,
+      "precioMedio": 1.685,
       "precioMin": 1.568,
       "precioMax": 1.761,
-      "variacionSemanal": 0
+      "variacionSemanal": -0.002
     },
     "asturias": {
       "precioMedio": 1.714,
@@ -152,10 +152,10 @@
       "variacionSemanal": 0
     },
     "las-palmas": {
-      "precioMedio": 1.55,
+      "precioMedio": 1.552,
       "precioMin": 1.439,
       "precioMax": 1.616,
-      "variacionSemanal": 0.001
+      "variacionSemanal": 0.002
     },
     "pontevedra": {
       "precioMedio": 1.673,
@@ -170,10 +170,10 @@
       "variacionSemanal": 0
     },
     "santa-cruz-de-tenerife": {
-      "precioMedio": 1.616,
-      "precioMin": 1.516,
+      "precioMedio": 1.619,
+      "precioMin": 1.518,
       "precioMax": 1.674,
-      "variacionSemanal": 0
+      "variacionSemanal": 0.003
     },
     "cantabria": {
       "precioMedio": 1.675,
@@ -197,7 +197,7 @@
       "precioMedio": 1.644,
       "precioMin": 1.539,
       "precioMax": 1.731,
-      "variacionSemanal": -0.001
+      "variacionSemanal": 0
     },
     "tarragona": {
       "precioMedio": 1.618,
@@ -251,7 +251,7 @@
       "precioMedio": 1.675,
       "precioMin": 1.532,
       "precioMax": 1.79,
-      "variacionSemanal": -0.001
+      "variacionSemanal": 0
     },
     "albacete": {
       "precioMedio": 1.671,
@@ -266,22 +266,22 @@
       "variacionSemanal": 0
     },
     "almeria": {
-      "precioMedio": 1.655,
+      "precioMedio": 1.654,
       "precioMin": 1.48,
-      "precioMax": 1.79,
-      "variacionSemanal": 0.001
+      "precioMax": 1.781,
+      "variacionSemanal": -0.001
     },
     "avila": {
       "precioMedio": 1.699,
       "precioMin": 1.597,
       "precioMax": 1.78,
-      "variacionSemanal": 0.001
+      "variacionSemanal": 0
     },
     "badajoz": {
-      "precioMedio": 1.683,
+      "precioMedio": 1.684,
       "precioMin": 1.539,
       "precioMax": 1.799,
-      "variacionSemanal": 0
+      "variacionSemanal": 0.001
     },
     "islas-baleares": {
       "precioMedio": 1.735,

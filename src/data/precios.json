@@ -27,7 +27,7 @@
     "galicia": {
       "precioMedio": 1.682,
       "precioMin": 1.52,
-      "precioMax": 1.766,
+      "precioMax": 1.761,
       "variacionSemanal": 0,
       "variacionMensual": -0.106
     },
@@ -42,14 +42,14 @@
       "precioMedio": 1.638,
       "precioMin": 1.51,
       "precioMax": 1.732,
-      "variacionSemanal": 0.001,
+      "variacionSemanal": 0,
       "variacionMensual": -0.1
     },
     "navarra": {
       "precioMedio": 1.619,
       "precioMin": 1.501,
       "precioMax": 1.732,
-      "variacionSemanal": -0.001,
+      "variacionSemanal": 0,
       "variacionMensual": -0.127
     },
     "pais-vasco": {
@@ -95,11 +95,11 @@
       "variacionMensual": -0.126
     },
     "islas-canarias": {
-      "precioMedio": 1.582,
+      "precioMedio": 1.584,
       "precioMin": 1.487,
       "precioMax": 1.644,
-      "variacionSemanal": 0.001,
-      "variacionMensual": -0.004
+      "variacionSemanal": 0.002,
+      "variacionMensual": -0.002
     },
     "cantabria": {
       "precioMedio": 1.675,

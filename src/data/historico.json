@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "meses": [
     {
       "fecha": "2024-12",
@@ -486,24 +486,24 @@
     },
     {
       "fecha": "2026-11",
-      "nacional": 1.659,
-      "comunidad-valenciana": 1.637,
-      "extremadura": 1.692,
-      "galicia": 1.682,
-      "madrid": 1.667,
-      "murcia": 1.638,
-      "navarra": 1.619,
-      "pais-vasco": 1.678,
-      "la-rioja": 1.653,
-      "andalucia": 1.679,
-      "aragon": 1.65,
-      "asturias": 1.714,
-      "islas-baleares": 1.735,
-      "islas-canarias": 1.584,
-      "cantabria": 1.675,
-      "castilla-la-mancha": 1.678,
-      "castilla-y-leon": 1.672,
-      "cataluna": 1.619
+      "nacional": 1.655,
+      "comunidad-valenciana": 1.632,
+      "extremadura": 1.688,
+      "galicia": 1.679,
+      "madrid": 1.665,
+      "murcia": 1.635,
+      "navarra": 1.613,
+      "pais-vasco": 1.675,
+      "la-rioja": 1.647,
+      "andalucia": 1.676,
+      "aragon": 1.647,
+      "asturias": 1.709,
+      "islas-baleares": 1.73,
+      "islas-canarias": 1.587,
+      "cantabria": 1.669,
+      "castilla-la-mancha": 1.674,
+      "castilla-y-leon": 1.668,
+      "cataluna": 1.615
     }
   ]
 }
